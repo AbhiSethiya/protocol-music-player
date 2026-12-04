@@ -1,0 +1,19 @@
+# Keep repository distribution/documentation-only (no source code or local build cache)
+node_modules/
+renderer/
+test/
+main.js
+preload.js
+package.json
+package-lock.json
+start.bat
+icon.png
+dist/win-unpacked/
+dist/builder-debug.yml
+dist/protocol/win-unpacked/
+dist/protocol/.icon-ico/
+dist/protocol/builder-debug.yml
+dist/protocol/builder-effective-config.yaml
+dist/protocol/*.exe
+dist/protocol/*.lnk
+dist/protocol/Protocol-v1.1.rar
