@@ -4,7 +4,6 @@ renderer/
 test/
 main.js
 preload.js
-streamEngine.js
 package.json
 package-lock.json
 start.bat
